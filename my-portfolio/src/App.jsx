@@ -7,7 +7,7 @@ export default function App() {
     <div className="min-h-screen bg-gray-50 text-gray-800">
       {/* Header */}
       <header className="border-b bg-white">
-        <div className="max-w-5xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-center md:justify-between">
+        <div className="max-w-screen-xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-center md:justify-between">
           <div>
             <h1 className="text-2xl font-bold">Renato Macedo</h1>
             <p className="text-gray-600">IT & Computer Vision Consultant</p>
@@ -15,27 +15,33 @@ export default function App() {
           <nav className="mt-4 md:mt-0 flex gap-6">
             <button
               onClick={() => setTab("overview")}
-              className={tab === "overview" ? "font-semibold" : "text-gray-500"}
+              className={`${tabButtonBase} ${
+                tab === "overview" ? tabButtonActive : tabButtonInactive
+              }`}
             >
               Overview
             </button>
             <button
               onClick={() => setTab("portfolio")}
-              className={
-                tab === "portfolio" ? "font-semibold" : "text-gray-500"
-              }
+              className={`${tabButtonBase} ${
+                tab === "portfolio" ? tabButtonActive : tabButtonInactive
+              }`}
             >
               Portfolio
             </button>
             <button
               onClick={() => setTab("cv")}
-              className={tab === "cv" ? "font-semibold" : "text-gray-500"}
+              className={`${tabButtonBase} ${
+                tab === "cv" ? tabButtonActive : tabButtonInactive
+              }`}
             >
               CV
             </button>
             <button
               onClick={() => setTab("contact")}
-              className={tab === "contact" ? "font-semibold" : "text-gray-500"}
+              className={`${tabButtonBase} ${
+                tab === "contact" ? tabButtonActive : tabButtonInactive
+              }`}
             >
               Contact
             </button>
@@ -44,23 +50,30 @@ export default function App() {
       </header>
 
       {/* Content */}
-      <main className="max-w-5xl mx-auto px-6 py-16">
+      <main className="max-w-screen-xl mx-auto px-6 py-16">
         {tab === "overview" && <Overview />}
         {tab === "portfolio" && <Portfolio />}
-        {tab === "portfolio" && <Portfolio />}
+
         {tab === "cv" && <CV />}
         {tab === "contact" && <Contact />}
       </main>
 
       {/* Footer */}
       <footer className="border-t bg-white">
-        <div className="max-w-5xl mx-auto px-6 py-6 text-sm text-gray-500">
+        <div className="max-w-screen-xl mx-auto px-6 py-6 text-sm text-gray-500">
           Building reliable AI and IT systems for real-world problems.
         </div>
       </footer>
     </div>
   );
 }
+
+const tabButtonBase =
+  "px-3 py-2 rounded-lg text-sm font-medium transition-colors";
+
+const tabButtonActive = "bg-gray-100 text-gray-900";
+
+const tabButtonInactive = "text-gray-600 hover:text-gray-900 hover:bg-gray-100";
 
 function Overview() {
   return (
@@ -69,7 +82,6 @@ function Overview() {
       <div className="w-full h-64 md:h-80 bg-gray-200 rounded-2xl flex items-center justify-center text-gray-500">
         Image / Photo / Diagram
       </div>
-
       {/* Text */}
       <div>
         <h2 className="text-3xl font-bold mb-4">What I Do</h2>
@@ -263,7 +275,7 @@ function TimelineBlock({ title, period, items }) {
 
 function Contact() {
   return (
-    <div className="max-w-xl">
+    <div className="max-w-2xl">
       <h2 className="text-3xl font-bold mb-4">Contact</h2>
       <p className="text-gray-600 mb-6">
         Interested in working together or need technical consulting? Let’s talk.
