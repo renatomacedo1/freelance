@@ -10,7 +10,9 @@ export default function App() {
         <div className="max-w-screen-xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-center md:justify-between">
           <div>
             <h1 className="text-2xl font-bold">Renato Macedo</h1>
-            <p className="text-gray-600">IT & Computer Vision Consultant</p>
+            <p className="text-gray-600">
+              Technology Consultant & Software Engineer
+            </p>
           </div>
           <nav className="mt-4 md:mt-0 flex gap-6">
             <button
@@ -61,7 +63,8 @@ export default function App() {
       {/* Footer */}
       <footer className="border-t bg-white">
         <div className="max-w-screen-xl mx-auto px-6 py-6 text-sm text-gray-500">
-          Building reliable AI and IT systems for real-world problems.
+          Designing and delivering technology solutions for real-world business
+          challenges.
         </div>
       </footer>
     </div>
@@ -79,44 +82,53 @@ function Overview() {
   return (
     <div className="grid md:grid-cols-2 gap-12 items-center">
       {/* Image placeholder */}
-      <div className="w-full h-64 md:h-80 bg-gray-200 rounded-2xl flex items-center justify-center text-gray-500">
-        Image / Photo / Diagram
-      </div>
+      <img
+        src="./public/renato_bw.png"
+        alt="Computer Vision System"
+        className="w-full h-64 md:h-80 object-cover rounded-2xl"
+      />
       {/* Text */}
       <div>
         <h2 className="text-3xl font-bold mb-4">What I Do</h2>
         <p className="text-gray-600 mb-6">
-          I design and implement AI-driven computer vision systems and robust IT
-          infrastructures for industrial and business environments.
+          I design and deliver technology solutions focused on real-world
+          business outcomes. My work is solution-based, meaning projects are
+          scoped, delivered, and priced according to the value and outcome, not
+          hourly rates. All development is carried out remotely, with
+          availability for on-site meetings in the Minho and Douro regions when
+          required.
         </p>
 
         <div className="grid gap-6">
           <div>
             <h3 className="font-semibold">Computer Vision & AI</h3>
             <p className="text-gray-600">
-              YOLO-based systems, image labeling pipelines, model training and
-              deployment.
+              End-to-end computer vision systems using YOLO-based models,
+              including image acquisition, labeling pipelines, model training,
+              validation, and deployment for real-world industrial use cases.
             </p>
           </div>
           <div>
             <h3 className="font-semibold">Custom Software Development</h3>
             <p className="text-gray-600">
-              C# / .NET and Node.js applications with API and robotics
-              integration.
+              Custom C# / .NET, Node.js and Python applications, focused on
+              reliability and maintainability, with integration of APIs,
+              industrial systems, and robotics platforms.
             </p>
           </div>
           <div>
             <h3 className="font-semibold">IT Infrastructure & Cloud</h3>
             <p className="text-gray-600">
-              Active Directory, Microsoft 365, infrastructure planning and
-              security.
+              Design, implementation, and maintenance of IT infrastructures,
+              including Active Directory, Microsoft 365, security policies, and
+              scalable infrastructure planning.
             </p>
           </div>
           <div>
             <h3 className="font-semibold">Technical Leadership</h3>
             <p className="text-gray-600">
-              Project coordination, technical consulting and small team
-              leadership.
+              Technical coordination and consulting, supporting small teams and
+              complex projects from concept to production-ready solutions.
             </p>
           </div>
         </div>
@@ -134,6 +146,14 @@ function Portfolio() {
   return (
     <div className="space-y-10">
       <h2 className="text-3xl font-bold">Portfolio</h2>
+
+      <p className="text-gray-600 mb-2">
+        Below are selected examples of projects where I designed and delivered
+        solution-oriented technology systems for industrial and business
+        environments. Projects are presented with a focus on problem, approach,
+        and outcome, rather than code samples. Some engagements are subject to
+        confidentiality; additional details can be shared upon request.
+      </p>
 
       <Project
         title="Industrial Computer Vision System"
@@ -170,6 +190,24 @@ function Portfolio() {
           "Infrastructure planning",
         ]}
       />
+
+      <Project
+        title="Personal Productivity Web Application"
+        context="A personal project developed to explore and solve everyday productivity and organization challenges through a single, unified web platform."
+        solution="Designed and implemented a modular web application offering multiple productivity tools, focusing on usability, performance, and maintainability.
+        The project covers the full lifecycle: concept, architecture, development, deployment, and ongoing iteration."
+        tech="Node.js, React, MongoDB, Express"
+        highlights={[
+          "Demonstrates end-to-end product development",
+          "Shows long-term maintenance and evolution",
+          "Highlights problem-solving beyond client work",
+        ]}
+      />
+
+      <p className="text-gray-600 mb-2">
+        Interested in a similar solution? Feel free to get in touch to discuss
+        your project.
+      </p>
     </div>
   );
 }
@@ -211,32 +249,21 @@ function CV() {
       </div>
 
       <TimelineBlock
-        title="IT & Computer Vision Consultant (Freelance)"
-        period="2024 – Present"
-        items={[
-          "Design and development of AI-driven computer vision systems",
-          "YOLO model integration into C#/.NET applications",
-          "Image capture, labeling, training and deployment pipelines",
-          "Industrial robotics API integration",
-          "IT consulting and infrastructure planning",
-        ]}
-      />
-
-      <TimelineBlock
-        title="Head of IT / Computer Vision Engineer"
-        period="Previous Company"
+        title="Head of IT / Computer Vision Engineer - ISQCTAG"
+        period="2023 - 2025"
         items={[
           "Led the IT department and managed company-wide infrastructure",
           "Administered Active Directory and Microsoft 365",
           "Planned IT infrastructure for new corporate facilities",
           "Led a team of 4 developers",
           "Developed and deployed YOLO-based computer vision systems",
+          "YOLO model integration into C#/.NET applications",
         ]}
       />
 
       <TimelineBlock
         title="Software Engineer – Devoteam"
-        period="2022 – 2024"
+        period="2022 – 2023"
         items={[
           "Feature development and bug fixing in internal projects",
           "Advanced training in Node.js, Redis and React",
@@ -245,7 +272,7 @@ function CV() {
       />
 
       <TimelineBlock
-        title="Software Engineer – ISQ & CTAG"
+        title="Software Engineer – ISQCTAG"
         period="2020 – 2022"
         items={[
           "End-to-end development of task planning web application",
