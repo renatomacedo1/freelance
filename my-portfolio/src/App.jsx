@@ -74,22 +74,25 @@ export default function App() {
 const tabButtonBase =
   "px-3 py-2 rounded-lg text-sm font-medium transition-colors";
 
-const tabButtonActive = "bg-gray-100 text-gray-900";
+const tabButtonActive = "bg-blue-100 text-blue-700 font-semibold";
 
-const tabButtonInactive = "text-gray-600 hover:text-gray-900 hover:bg-gray-100";
+const tabButtonInactive = "text-gray-600 hover:text-blue-700 hover:bg-blue-50";
 
 function Overview() {
   return (
     <div className="grid md:grid-cols-2 gap-12 items-center">
       {/* Image placeholder */}
       <img
-        src="./public/renato_bw.png"
+        src="/renato_bw.png"
         alt="Computer Vision System"
         className="w-full h-64 md:h-80 object-cover rounded-2xl"
       />
       {/* Text */}
       <div>
-        <h2 className="text-3xl font-bold mb-4">What I Do</h2>
+        <h2 className="text-3xl font-bold mb-4 text-gray-900">
+          <span className="text-blue-600">What I Do</span>
+        </h2>
+
         <p className="text-gray-600 mb-6">
           I design and deliver technology solutions focused on real-world
           business outcomes. My work is solution-based, meaning projects are
@@ -182,12 +185,13 @@ function Portfolio() {
       <Project
         title="IT Infrastructure & Microsoft Ecosystem"
         context="Company-wide IT management and expansion."
-        solution="Managed AD and Microsoft 365, designed IT infrastructure for new facilities."
-        tech="Active Directory, Microsoft 365, Networking"
+        solution="Managed Active Directory and Microsoft 365, designed IT infrastructure for new facilities, and provided ongoing maintenance for a production WordPress-based web platform and its hosting environment."
+        tech="Active Directory, Microsoft 365, Networking, WordPress, Server Administration"
         highlights={[
           "Group Policies (GPOs)",
           "User and access management",
           "Infrastructure planning",
+          "Production WordPress platform and server maintenance",
         ]}
       />
 
@@ -198,10 +202,12 @@ function Portfolio() {
         The project covers the full lifecycle: concept, architecture, development, deployment, and ongoing iteration."
         tech="Node.js, React, MongoDB, Express"
         highlights={[
-          "Demonstrates end-to-end product development",
-          "Shows long-term maintenance and evolution",
-          "Highlights problem-solving beyond client work",
+          "End-to-end product design and implementation",
+          "Modular architecture supporting multiple independent tools",
+          "Focus on usability, performance, and long-term maintainability",
+          "Deployment, monitoring, and ongoing iteration in a production environment",
         ]}
+        link="https://fredstools.xyz"
       />
 
       <p className="text-gray-600 mb-2">
@@ -212,24 +218,41 @@ function Portfolio() {
   );
 }
 
-function Project({ title, context, solution, tech, highlights }) {
+function Project({ title, context, solution, tech, highlights, link }) {
   return (
-    <div className="bg-white rounded-2xl p-6 shadow-sm">
+    <div className="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-blue-600">
       <h3 className="text-xl font-semibold mb-2">{title}</h3>
+
       <p className="text-gray-600 mb-2">
         <strong>Context:</strong> {context}
       </p>
-      <p className="text-gray-600 mb-2">
+
+      <p className="text-gray-600 mb-2 whitespace-pre-line">
         <strong>Solution:</strong> {solution}
       </p>
+
       <p className="text-gray-600 mb-4">
         <strong>Technologies:</strong> {tech}
       </p>
-      <ul className="list-disc list-inside text-gray-600">
-        {highlights.map((h, i) => (
-          <li key={i}>{h}</li>
-        ))}
-      </ul>
+
+      {highlights?.length > 0 && (
+        <ul className="list-disc list-inside text-gray-600 mb-4">
+          {highlights.map((h, i) => (
+            <li key={i}>{h}</li>
+          ))}
+        </ul>
+      )}
+
+      {link && (
+        <a
+          href={link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block text-sm font-medium text-blue-600 underline hover:text-blue-800"
+        >
+          Visit project →
+        </a>
+      )}
     </div>
   );
 }
@@ -240,8 +263,8 @@ function CV() {
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <h2 className="text-3xl font-bold">Curriculum Vitae</h2>
         <a
-          href="/Renato_Macedo_CV.pdf"
-          className="inline-flex items-center justify-center rounded-xl bg-gray-900 px-5 py-3 text-sm font-medium text-white hover:bg-gray-700"
+          href="/Renato Macedo - CV 2026.pdf"
+          className="inline-flex items-center justify-center rounded-xl bg-blue-600 px-5 py-3 text-sm font-medium text-white hover:bg-blue-700 transition-colors"
           download
         >
           Download PDF
@@ -255,9 +278,10 @@ function CV() {
           "Led the IT department and managed company-wide infrastructure",
           "Administered Active Directory and Microsoft 365",
           "Planned IT infrastructure for new corporate facilities",
-          "Led a team of 4 developers",
+          "Led a team of 3 developers",
           "Developed and deployed YOLO-based computer vision systems",
           "YOLO model integration into C#/.NET applications",
+          "Maintained and supported a production WordPress-based website, including server administration, updates, backups, and security measures",
         ]}
       />
 
@@ -278,6 +302,15 @@ function CV() {
           "End-to-end development of task planning web application",
           "Node.js, Express, MongoDB and SQL Server",
           "ASP.NET and VB.NET enterprise applications",
+        ]}
+      />
+
+      <TimelineBlock
+        title="Software Engineer – ISQ"
+        period="2020"
+        items={[
+          "Full-stack web development using JavaScript, Node.js, Express, and MongoDB",
+          "Research on state-of-the-art computer vision applications using drones for industrial use cases",
         ]}
       />
     </div>
@@ -310,15 +343,18 @@ function Contact() {
       <div className="space-y-4">
         <p>
           📧{" "}
-          <a className="underline" href="mailto:renato_macedo_1@hotmail.com">
+          <a
+            className="text-blue-600 underline hover:text-blue-800"
+            href="mailto:renato_macedo_1@hotmail.com"
+          >
             renato_macedo_1@hotmail.com
           </a>
         </p>
         <p>
           💼{" "}
           <a
-            className="underline"
-            href="https://www.linkedin.com"
+            className="text-blue-600 underline hover:text-blue-800"
+            href="https://linkedin.com/in/renato-macedo-profile"
             target="_blank"
           >
             LinkedIn
@@ -327,7 +363,7 @@ function Contact() {
         <p>
           🐙{" "}
           <a
-            className="underline"
+            className="text-blue-600 underline hover:text-blue-800"
             href="https://github.com/renatomacedo1"
             target="_blank"
           >
