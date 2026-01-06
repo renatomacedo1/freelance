@@ -195,7 +195,7 @@ function Portfolio() {
         ]}
       />
 
-      <Project
+      {/* <Project
         title="Personal Productivity Web Application"
         context="A personal project developed to explore and solve everyday productivity and organization challenges through a single, unified web platform."
         solution="Designed and implemented a modular web application offering multiple productivity tools, focusing on usability, performance, and maintainability.
@@ -208,7 +208,7 @@ function Portfolio() {
           "Deployment, monitoring, and ongoing iteration in a production environment",
         ]}
         link="https://fredstools.xyz"
-      />
+      />*/}
 
       <p className="text-gray-600 mb-2">
         Interested in a similar solution? Feel free to get in touch to discuss
