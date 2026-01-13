@@ -4,7 +4,7 @@ export default function App() {
   const [tab, setTab] = useState("overview");
 
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-800">
+    <div className="min-h-screen bg-gray-50 text-gray-800 flex flex-col">
       {/* Header */}
       <header className="border-b bg-white">
         <div className="max-w-screen-xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-center md:justify-between">
@@ -52,17 +52,16 @@ export default function App() {
       </header>
 
       {/* Content */}
-      <main className="max-w-screen-xl mx-auto px-6 py-16">
+      <main className="flex-grow max-w-screen-xl mx-auto px-6 py-16">
         {tab === "overview" && <Overview />}
         {tab === "portfolio" && <Portfolio />}
-
         {tab === "cv" && <CV />}
         {tab === "contact" && <Contact />}
       </main>
 
       {/* Footer */}
-      <footer className="border-t bg-white">
-        <div className="max-w-screen-xl mx-auto px-6 py-6 text-sm text-gray-500">
+      <footer className="border-t bg-gradient-to-r from-blue-50 via-blue-100 to-blue-50">
+        <div className="max-w-screen-xl mx-auto px-6 py-6 text-sm text-gray-600">
           Designing and delivering technology solutions for real-world business
           challenges.
         </div>
@@ -123,8 +122,8 @@ function Overview() {
             <h3 className="font-semibold">IT Infrastructure & Cloud</h3>
             <p className="text-gray-600">
               Design, implementation, and maintenance of IT infrastructures,
-              including Active Directory, Microsoft 365, security policies, and
-              scalable infrastructure planning.
+              including Active Directory, Microsoft Azure, security policies,
+              and scalable infrastructure planning.
             </p>
           </div>
           <div>
@@ -319,7 +318,7 @@ function CV() {
 
 function TimelineBlock({ title, period, items }) {
   return (
-    <div className="bg-white rounded-2xl p-6 shadow-sm">
+    <div className="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-blue-600">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
         <h3 className="text-xl font-semibold">{title}</h3>
         <span className="text-sm text-gray-500">{period}</span>
