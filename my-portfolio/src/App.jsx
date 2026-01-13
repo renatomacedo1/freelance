@@ -79,24 +79,28 @@ const tabButtonInactive = "text-gray-600 hover:text-blue-700 hover:bg-blue-50";
 
 function Overview() {
   return (
-    <div className="grid md:grid-cols-2 gap-12 items-center">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
       {/* Image placeholder */}
-      <img
-        src="/renato_bw.png"
-        alt="Computer Vision System"
-        className="w-full h-64 md:h-80 object-cover rounded-2xl"
-      />
+      <div className="relative md:col-span-1 h-80 md:h-[420px] rounded-3xl overflow-hidden shadow-xl">
+        <img
+          src="/renato_bw.png"
+          alt="Renato Macedo"
+          className="absolute inset-0 w-full h-full object-cover object-top scale-105"
+        />
+
+        {/* Overlay gradient */}
+        <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/30 via-transparent to-transparent"></div>
+      </div>
+
       {/* Text */}
-      <div>
+      <div className="md:col-span-2 relative z-10 lg:pl-8">
         <h2 className="text-3xl font-bold mb-4 text-gray-900">
           <span className="text-blue-600">What I Do</span>
         </h2>
 
         <p className="text-gray-600 mb-6">
           I design and deliver technology solutions focused on real-world
-          business outcomes. My work is solution-based, meaning projects are
-          scoped, delivered, and priced according to the value and outcome, not
-          hourly rates. All development is carried out remotely, with
+          business outcomes. All development is carried out remotely, with
           availability for on-site meetings in the Minho and Douro regions when
           required.
         </p>
@@ -208,11 +212,12 @@ function Portfolio() {
         ]}
         link="https://fredstools.xyz"
       />*/}
-
-      <p className="text-gray-600 mb-2">
-        Interested in a similar solution? Feel free to get in touch to discuss
-        your project.
-      </p>
+      <h3 className="text-2xl font-bold mb-2 text-gray-600">
+        <span className="text-blue-600">
+          Interested in a similar solution? Feel free to get in touch to discuss
+          your project.
+        </span>
+      </h3>
     </div>
   );
 }
@@ -340,8 +345,8 @@ function Contact() {
         Interested in working together or need technical consulting? Let’s talk.
       </p>
       <div className="space-y-4">
-        <p>
-          📧{" "}
+        <p className="flex items-center gap-3">
+          <img src="/email.svg" alt="Email" className="w-5 h-5" />
           <a
             className="text-blue-600 underline hover:text-blue-800"
             href="mailto:renato_macedo_1@hotmail.com"
@@ -349,22 +354,26 @@ function Contact() {
             renato_macedo_1@hotmail.com
           </a>
         </p>
-        <p>
-          💼{" "}
+
+        <p className="flex items-center gap-3">
+          <img src="/linkedin.svg" alt="LinkedIn" className="w-5 h-5" />
           <a
             className="text-blue-600 underline hover:text-blue-800"
             href="https://linkedin.com/in/renato-macedo-profile"
             target="_blank"
+            rel="noopener noreferrer"
           >
             LinkedIn
           </a>
         </p>
-        <p>
-          🐙{" "}
+
+        <p className="flex items-center gap-3">
+          <img src="/github.svg" alt="GitHub" className="w-5 h-5" />
           <a
             className="text-blue-600 underline hover:text-blue-800"
             href="https://github.com/renatomacedo1"
             target="_blank"
+            rel="noopener noreferrer"
           >
             GitHub
           </a>
