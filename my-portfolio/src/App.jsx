@@ -11,7 +11,7 @@ export default function App() {
           <div>
             <h1 className="text-2xl font-bold">Renato Macedo</h1>
             <p className="text-gray-600">
-              Technology Consultant & Software Engineer
+              Software Engineer
             </p>
           </div>
           <nav className="mt-4 md:mt-0 flex gap-6">
@@ -62,8 +62,7 @@ export default function App() {
       {/* Footer */}
       <footer className="border-t bg-gradient-to-r from-blue-50 via-blue-100 to-blue-50">
         <div className="max-w-screen-xl mx-auto px-6 py-6 text-sm text-gray-600">
-          Designing and delivering technology solutions for real-world business
-          challenges.
+          Building reliable backend software and business applications.
         </div>
       </footer>
     </div>
@@ -99,49 +98,48 @@ function Overview() {
         </h2>
 
         <p className="text-gray-600 mb-6">
-          I design and deliver technology solutions focused on real-world
-          business outcomes. All development is carried out remotely, with
-          availability for on-site meetings in the Minho and Douro regions when
-          required.
+          I build backend software and business applications focused on
+          reliability, maintainability, and practical outcomes. Available
+          remotely, with availability for on-site meetings in the Minho and
+          Douro regions when required.
         </p>
 
         <div className="grid gap-6">
           <div>
-            <h3 className="font-semibold">Computer Vision & AI</h3>
+            <h3 className="font-semibold">Backend & API Development</h3>
             <p className="text-gray-600">
-              End-to-end computer vision systems using YOLO-based models,
-              including image acquisition, labeling pipelines, model training,
-              validation, and deployment for real-world industrial use cases.
+              Server-side applications and REST APIs using Python, Node.js, and
+              C#/.NET, with a focus on clean architecture, reliability, and
+              long-term maintainability.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold">Custom Software Development</h3>
+            <h3 className="font-semibold">Database Design & Integration</h3>
             <p className="text-gray-600">
-              Custom C# / .NET, Node.js and Python applications, focused on
-              reliability and maintainability, with integration of APIs,
-              industrial systems, and robotics platforms.
+              Data modelling, query optimisation, and integration across SQL and
+              NoSQL databases — PostgreSQL, SQL Server, and MongoDB.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold">IT Infrastructure & Cloud</h3>
+            <h3 className="font-semibold">Business Applications</h3>
             <p className="text-gray-600">
-              Design, implementation, and maintenance of IT infrastructures,
-              including Active Directory, Microsoft Azure, security policies,
-              and scalable infrastructure planning.
+              Custom internal tools and business applications, covering the full
+              software lifecycle from requirements gathering to deployment and
+              ongoing maintenance.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold">Technical Leadership</h3>
+            <h3 className="font-semibold">Industrial Software Solutions</h3>
             <p className="text-gray-600">
-              Technical coordination and consulting, supporting small teams and
-              complex projects from concept to production-ready solutions.
+              Software integration with industrial systems, including robotics
+              APIs and automated data pipelines for manufacturing and inspection
+              environments.
             </p>
           </div>
         </div>
 
         <div className="mt-8 text-sm text-gray-500">
-          Tech Stack: YOLO · C# · .NET · Python · Node.js · Active Directory ·
-          Microsoft 365 · SQL · MongoDB
+          Tech Stack: Python · SQL · Node.js · PostgreSQL · MongoDB · SQL Server · C# · .NET · Express.js
         </div>
       </div>
     </div>
@@ -162,56 +160,31 @@ function Portfolio() {
       </p>
 
       <Project
-        title="Industrial Computer Vision System"
-        context="Industrial inspection and automation use case."
-        solution="Developed a C#/.NET application integrating YOLOv11 for image capture, labeling, training and inference."
-        tech="YOLOv11, C#, .NET, OpenCV, Robotics API"
+        title="Task Planning Platform"
+        context="Internal business application for a technology and inspection company, built to replace manual task coordination across departments."
+        solution="Designed and developed a full-stack web application from scratch, covering requirements gathering, architecture, backend development, database design, and deployment. Owned the full software lifecycle end to end."
+        tech="Node.js, Express.js, MongoDB, SQL Server, JavaScript"
         highlights={[
-          "Image acquisition and dataset management",
-          "Manual and assisted image labeling",
-          "Robot programming API integration",
+          "End-to-end ownership from requirements to production",
+          "RESTful API design and authentication/authorisation",
+          "Relational and document database modelling",
+          "User management and role-based access control",
+          "Ongoing maintenance and iterative feature delivery",
         ]}
       />
 
       <Project
-        title="YOLOv5 Vision Projects"
-        context="Multiple AI-driven computer vision projects."
-        solution="Led development and implementation of YOLOv5-based systems with a team of developers."
-        tech="YOLOv5, Python, Computer Vision"
+        title="Industrial Automation Software"
+        context="Manufacturing environment requiring automated inspection and data capture integrated with robotic systems."
+        solution="Built a C#/.NET desktop application integrating with robotics programming APIs and an automated data pipeline, enabling reliable, repeatable inspection workflows on the production floor."
+        tech="C#, .NET, SQL Server, Robotics API"
         highlights={[
-          "Model training and validation",
-          "Team leadership",
-          "Industrial deployment",
+          "Desktop application for industrial operators",
+          "Integration with robotics programming API",
+          "Automated image acquisition and data management pipeline",
+          "Reliable, deterministic workflows for production environments",
         ]}
       />
-
-      <Project
-        title="IT Infrastructure & Microsoft Ecosystem"
-        context="Company-wide IT management and expansion."
-        solution="Managed Active Directory and Microsoft 365, designed IT infrastructure for new facilities, and provided ongoing maintenance for a production WordPress-based web platform and its hosting environment."
-        tech="Active Directory, Microsoft 365, Networking, WordPress, Server Administration"
-        highlights={[
-          "Group Policies (GPOs)",
-          "User and access management",
-          "Infrastructure planning",
-          "Production WordPress platform and server maintenance",
-        ]}
-      />
-
-      {/* <Project
-        title="Personal Productivity Web Application"
-        context="A personal project developed to explore and solve everyday productivity and organization challenges through a single, unified web platform."
-        solution="Designed and implemented a modular web application offering multiple productivity tools, focusing on usability, performance, and maintainability.
-        The project covers the full lifecycle: concept, architecture, development, deployment, and ongoing iteration."
-        tech="Node.js, React, MongoDB, Express"
-        highlights={[
-          "End-to-end product design and implementation",
-          "Modular architecture supporting multiple independent tools",
-          "Focus on usability, performance, and long-term maintainability",
-          "Deployment, monitoring, and ongoing iteration in a production environment",
-        ]}
-        link="https://fredstools.xyz"
-      />*/}
       <h3 className="text-2xl font-bold mb-2 text-gray-600">
         <span className="text-blue-600">
           Interested in a similar solution? Feel free to get in touch to discuss
@@ -276,16 +249,14 @@ function CV() {
       </div>
 
       <TimelineBlock
-        title="Head of IT / Computer Vision Engineer - ISQCTAG"
-        period="2023 - 2025"
+        title="Software Engineer – ISQCTAG"
+        period="2023 – 2025"
         items={[
-          "Led the IT department and managed company-wide infrastructure",
-          "Administered Active Directory and Microsoft 365",
-          "Planned IT infrastructure for new corporate facilities",
-          "Led a team of 3 developers",
-          "Developed and deployed YOLO-based computer vision systems",
-          "YOLO model integration into C#/.NET applications",
-          "Maintained and supported a production WordPress-based website, including server administration, updates, backups, and security measures",
+          "Designed and developed C#/.NET desktop applications for industrial automation",
+          "Integrated software with robotics APIs and automated data acquisition pipelines",
+          "Designed and maintained SQL Server databases for production systems",
+          "Gathered requirements and delivered internal software solutions end to end",
+          "Administered Active Directory, Microsoft 365, and internal IT systems",
         ]}
       />
 
@@ -314,7 +285,6 @@ function CV() {
         period="2020"
         items={[
           "Full-stack web development using JavaScript, Node.js, Express, and MongoDB",
-          "Research on state-of-the-art computer vision applications using drones for industrial use cases",
         ]}
       />
     </div>
